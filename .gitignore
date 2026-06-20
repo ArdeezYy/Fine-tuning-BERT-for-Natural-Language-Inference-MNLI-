@@ -1,0 +1,36 @@
+# Datasets
+data/raw/
+data/processed/
+
+# Model checkpoints (too large for Git)
+saved_models/
+results/checkpoint-*/
+results/*/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+
+# Logs
+logs/
+wandb/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
